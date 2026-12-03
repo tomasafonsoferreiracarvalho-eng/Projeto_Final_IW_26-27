@@ -2,7 +2,7 @@ function Oi() {
     return (
         <section>
             <div>
-                <p>oi</p>
+                <p>oi?</p>
             </div>
             <div>
                 <p>tomas</p>
