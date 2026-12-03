@@ -1,5 +1,3 @@
-import NavBar from "../components/compartilhado/Nav";
-
 function Oi() {
     return (
         <section>
@@ -13,4 +11,4 @@ function Oi() {
         </section>
     )}
 
-export default Oi;
+export default Index;
