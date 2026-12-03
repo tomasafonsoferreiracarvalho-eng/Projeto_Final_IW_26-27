@@ -2,7 +2,7 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import reportWebVitals from './reportWebVitals';
-
+import Footer from './components/compartilhado/Footer.jsx';
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
@@ -17,6 +17,10 @@ root.render(
     <BrowserRouter>
       <NavBar />
       <Index />
+<<<<<<< Updated upstream
+=======
+      <Footer />
+>>>>>>> Stashed changes
     </BrowserRouter>
   </React.StrictMode>
 );
