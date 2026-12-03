@@ -16,6 +16,7 @@ root.render(
   <React.StrictMode>
     <BrowserRouter>
       <NavBar />
+      <Index />
     </BrowserRouter>
   </React.StrictMode>
 );
