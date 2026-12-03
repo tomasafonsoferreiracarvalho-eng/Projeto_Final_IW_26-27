@@ -17,10 +17,7 @@ root.render(
     <BrowserRouter>
       <NavBar />
       <Index />
-<<<<<<< Updated upstream
-=======
       <Footer />
->>>>>>> Stashed changes
     </BrowserRouter>
   </React.StrictMode>
 );
