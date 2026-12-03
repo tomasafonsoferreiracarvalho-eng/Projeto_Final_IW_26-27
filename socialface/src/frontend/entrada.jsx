@@ -1,4 +1,6 @@
-function Oi() {
+import NavBar from "../components/compartilhado/Nav";
+
+function Index() {
     return (
         <section>
             <NavBar />
