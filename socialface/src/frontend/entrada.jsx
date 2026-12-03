@@ -1,4 +1,4 @@
-function Oi() {
+function Index() {
     return (
         <section>
             <div>
@@ -10,4 +10,4 @@ function Oi() {
         </section>
     )}
 
-export default Oi;
+export default Index;
