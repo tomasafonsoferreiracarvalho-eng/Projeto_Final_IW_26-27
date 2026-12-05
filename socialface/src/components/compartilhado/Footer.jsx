@@ -7,7 +7,7 @@ const team = [
 
 function Footer() {
   return (
-    <footer className="container my-3">
+    <footer className="container-fluid my-3">
       <div className="bg-dark text-light shadow rounded-5 px-4 px-md-5 py-4">
         <div className="row gy-4">
           {/* Marca */}
