@@ -1,10 +1,14 @@
 function FaceMessage() {
     return (
-        <section>
-            <div>
-                <p>FaceMessage</p>
-            </div>
-        </section>
+        <>
+        <title>FaceMessage | SocialFace</title>
+        <meta name="description" content="Envie mensagens e receba aqui na Socialface" />
+            <section>
+                <div>
+                    <p>FaceMessage</p>
+                </div>
+            </section>
+        </>
     )
 };
 

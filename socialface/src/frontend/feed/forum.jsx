@@ -1,10 +1,14 @@
 function Forum() {
     return (
-        <section>
-            <div>
-                <p>Fórum</p>
-            </div>
-        </section>
+        <>
+        <title>Fórum | FaceMessage</title>
+        <meta name="description" content="Saiba mais sobre a vida dos seus amigos" />
+            <section>
+                <div>
+                    <p>Fórum</p>
+                </div>
+            </section>
+        </>
     )
 };
 

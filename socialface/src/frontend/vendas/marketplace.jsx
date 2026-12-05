@@ -1,10 +1,14 @@
 function Marketplace() {
     return (
-        <section>
-            <div>
-                <p>Marketplace</p>
-            </div>
-        </section>
+        <>
+        <title>Marketplace | SocialFace</title>
+        <meta name="description" content=""/>
+            <section>
+                <div>
+                    <p>Marketplace</p>
+                </div>
+            </section>
+        </>
     )
 };
 
