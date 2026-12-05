@@ -12,7 +12,7 @@ function NavBar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="container my-3">
+    <header className="container-fluid my-3">
       <nav className="navbar navbar-expand-md bg-white shadow rounded-pill px-4 py-2">
         <Link to="/" className="navbar-brand d-flex align-items-center">
           <img
