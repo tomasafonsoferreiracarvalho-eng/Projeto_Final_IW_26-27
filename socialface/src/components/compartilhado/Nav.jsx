@@ -12,8 +12,16 @@ function NavBar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="container-fluid my-3">
-      <nav className="navbar navbar-expand-md bg-white shadow rounded-pill px-4 py-2">
+    <header
+      className={`container-fluid px-3 px-md-5 my-3 ${
+        open ? "rounded-0" : "rounded-4"
+      }`}
+    >
+      <nav
+        className={`navbar navbar-expand-md bg-white shadow px-4 py-2 ${
+          open ? "rounded-0" : "rounded-pill"
+        }`}
+      >
         <Link to="/" className="navbar-brand d-flex align-items-center">
           <img
             src="/socialface-logo.svg"
@@ -35,7 +43,7 @@ function NavBar() {
         </button>
 
         <div className={`collapse navbar-collapse ${open ? "show" : ""}`}>
-          <ul className="navbar-nav ms-auto gap-md-2 fs-5">
+          <ul className="navbar-nav ms-auto gap-2 fs-5 mt-3 mt-md-0 pb-2 pb-md-0">
             {links.map(({ to, label }) => (
               <li className="nav-item" key={to}>
                 <NavLink
