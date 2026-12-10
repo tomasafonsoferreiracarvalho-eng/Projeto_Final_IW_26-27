@@ -7,9 +7,11 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
 import Index from './frontend/entrada.jsx';
+import './index.css';
+import './App.css';
 
 import { BrowserRouter } from "react-router-dom";
-import NavBar from './components/compartilhado/Nav.jsx';
+import NavBar from './components/compartilhado/Header.jsx';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(

@@ -1,6 +1,6 @@
 function Footer() {
     return(
-        <footer>
+        <footer className="background background-primary">
             <div>
                 <p>Placeholder</p>
             </div>
