@@ -1,4 +1,3 @@
-
 function Index() {
     return (
         <section>
