@@ -27,14 +27,14 @@ function Header() {
           <button
             type="button"
             onClick={() => setAberto(!aberto)}
-            className="btn btn-link text-white text-decoration-none d-sm-none p-1"
+            className="btn btn-link text-white text-decoration-none d-md-none p-1"
             aria-label="Alternar navegação"
             aria-expanded={aberto}
           >
             <i className={`bi ${aberto ? "bi-x-lg" : "bi-list"} fs-3`}></i>
           </button>
 
-          <div className="d-none d-sm-flex align-items-center gap-2 fs-6">
+          <div className="d-none d-md-flex align-items-center gap-2 fs-6">
             <NavLink
               to="/"
               onClick={fechar}
@@ -90,7 +90,7 @@ function Header() {
         </div>
 
         {aberto && (
-          <div className="d-flex d-sm-none flex-column border-top border-secondary mt-2 pt-2 gap-1 fs-6">
+          <div className="d-flex d-dm-none flex-column border-top border-secondary mt-2 pt-2 gap-1 fs-6">
             <NavLink
               to="/"
               onClick={fechar}
