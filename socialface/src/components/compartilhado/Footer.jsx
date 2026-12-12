@@ -37,6 +37,7 @@ function Footer() {
                             <li><Link to="/feed" className="text-light text-decoration-none">Fórum</Link></li>
                             <li><Link to="/conversa" className="text-light text-decoration-none">FaceMessage</Link></li>
                             <li><Link to="/sobre" className="text-light text-decoration-none">Sobre</Link></li>
+                            <li><Link to="/perfil" className="text-light text-decoration-none">Perfil</Link></li>
                         </ul>
                     </div>
 

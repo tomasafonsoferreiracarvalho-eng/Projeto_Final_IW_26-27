@@ -21,22 +21,28 @@ import Termos from './frontend/termos-e-condicoes/termos.jsx';
 import Direitos from './frontend/direitos/direitos.jsx';
 import Privacidade from './frontend/privacidade/privacidade.jsx';
 import Cookies from './frontend/cookies/cookies.jsx';
+import Perfil from './frontend/perfil/perfil.jsx';
+import Login from './frontend/login/login.jsx';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
     <BrowserRouter>
       <NavBar />
-        <Routes>
-          <Route path="/" element={<Index />} />
-          <Route path="/vendas" element={<Marketplace />} />
-          <Route path="/feed" element={<Forum />} />
-          <Route path="/conversa" element={<FaceMessage />} />
-          <Route path="/sobre" element={<Sobre />} />
-          <Route path="/termos-e-condicoes" element={<Termos />} />
-          <Route path="/direitos" element={<Direitos />} />
-          <Route path="/privacidade" element={<Privacidade />} />
-          <Route path="/cookies" element={<Cookies />} />
+      <Routes>
+        <Route path="/" element={<Index />} />
+        <Route path="/vendas" element={<Marketplace />} />
+        <Route path="/feed" element={<Forum />} />
+        <Route path="/conversa" element={<FaceMessage />} />
+        <Route path="/sobre" element={<Sobre />} />
+        <Route path="/termos-e-condicoes" element={<Termos />} />
+        <Route path="/direitos" element={<Direitos />} />
+        <Route path="/privacidade" element={<Privacidade />} />
+        <Route path="/cookies" element={<Cookies />} />
+        <Route path="/perfil" element={<Perfil />} />
+        <Route path="/perfil/:username" element={<Perfil />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/registo" element={<Login modoInicial="registo" />} />
       </Routes>
       <Footer />
     </BrowserRouter>

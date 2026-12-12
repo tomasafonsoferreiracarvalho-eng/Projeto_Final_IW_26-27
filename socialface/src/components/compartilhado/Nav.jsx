@@ -6,6 +6,7 @@ const links = [
   { to: "/vendas", label: "Loja" },
   { to: "/conversa", label: "Mensagens" },
   { to: "/feed", label: "Fórum" },
+  { to: "/perfil", label: "Perfil"},
 ];
 
 function NavBar() {
